@@ -1,5 +1,5 @@
 **SPM-2023-LES**
-* [ **Home** ](https://github.com/saralonghi/SPM-2023-LES-Frontend/Getting-started)
+* [ **Home** ](https://github.com/saralonghi/SPM-2023-LES-Frontend/wiki/Getting-started)
 
 **About the project**
 * [ **Getting started** ](https://github.com/saralonghi/SPM-2023-LES-Frontend/wiki/Getting-started)
